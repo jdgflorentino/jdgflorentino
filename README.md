@@ -2,7 +2,7 @@
 
 
 
-- 📊 Sou Software Engineer I na CloudWalk
+- 📊 Sou Software Engineer II na CloudWalk
 - 🌱 Atualmente estudo RoR
 - 👩‍🦱 Pronomes: ela/dela.
 
